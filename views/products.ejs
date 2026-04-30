@@ -1,0 +1,40 @@
+<link rel="stylesheet" href="/style.css">
+<div class="container">
+
+  <div class="sidebar">
+    <h2>ProductApp</h2>
+    <a href="/products">Products</a>
+  </div>
+
+  <div class="main">
+    <h2>Products</h2>
+
+    <button class="btn-add">+ Add Product</button>
+
+    <div class="card">
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Description</th>
+          <th>Action</th>
+        </tr>
+
+        <% products.forEach(p => { %>
+        <tr>
+          <td><%= p.productName %></td>
+          <td>₹<%= p.price %></td>
+          <td><%= p.description %></td>
+          <td>
+            <a href="/products/<%= p._id %>/edit">
+              <button class="btn btn-edit">Edit</button>
+            </a>
+          </td>
+        </tr>
+        <% }) %>
+
+      </table>
+    </div>
+
+  </div>
+</div>

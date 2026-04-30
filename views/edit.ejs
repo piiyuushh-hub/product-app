@@ -1,0 +1,30 @@
+<link rel="stylesheet" href="/style.css">
+
+<div class="container">
+
+  <div class="sidebar">
+    <h2>ProductApp</h2>
+  </div>
+
+  <div class="main">
+    <div class="card">
+      <h2>Edit Product</h2>
+
+      <p style="color: gray;">Product name cannot be changed</p>
+
+      <form method="POST">
+        <label>Product Name</label>
+        <input value="<%= product.productName %>" disabled>
+
+        <label>Price</label>
+        <input name="price" value="<%= product.price %>">
+
+        <label>Description</label>
+        <textarea name="description"><%= product.description %></textarea>
+
+        <button>Update</button>
+      </form>
+    </div>
+  </div>
+
+</div>
